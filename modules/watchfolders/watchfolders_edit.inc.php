@@ -71,6 +71,7 @@
     $value=$v;
     $title=$v;
    }
+   $title=$this->t('WATCHFOLDERS_SCRIPT_TYPE_'.$value, $title);
    $out['SCRIPT_TYPE_OPTIONS'][]=array('VALUE'=>$value, 'TITLE'=>$title);
    $script_type_opt[$value]=$title;
   }
